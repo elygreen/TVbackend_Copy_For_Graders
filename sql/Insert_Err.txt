@@ -1,0 +1,15 @@
+CREATE DEFINER=`root`@`localhost` PROCEDURE `Insert_Err`(
+Err_Date_Time_param		DATETIME,
+Err_Host_param			VARCHAR(30),
+Err_Station_param		VARCHAR(30),
+Err_Error_param			VARCHAR(200),
+Err_LineNum_param		INT,
+Err_Severity_param		VARCHAR(10)
+)
+BEGIN
+
+INSERT INTO dc.Errors
+	(Date_Time, Host_Name, Station, Error_Str, LineNum, Severity)
+VALUES
+	(Err_Date_Time_param, Err_Host_param, Err_Station_param, Err_Error_param, Err_LineNum_param, Err_Severity_param);
+END

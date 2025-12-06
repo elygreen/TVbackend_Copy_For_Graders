@@ -1,0 +1,55 @@
+# depslib dependency file v1.0
+1706569854 source:/home/henry/TVbackend(5-5-1)/main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<sys/time.h>
+	<mysql/mysql.h>
+	<unistd.h>
+	<signal.h>
+	<assert.h>
+	<fcntl.h>
+	<errno.h>
+	<dirent.h>
+	<sys/wait.h>
+	<signal.h>
+	<sys/stat.h>
+	<sys/statvfs.h>
+
+1746144151 source:/home/henry/TVbackend/main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<sys/time.h>
+	<mysql/mysql.h>
+	<unistd.h>
+	<signal.h>
+	<assert.h>
+	<fcntl.h>
+	<errno.h>
+	<dirent.h>
+	<sys/wait.h>
+	<sys/stat.h>
+	<sys/statvfs.h>
+	<sys/mman.h>
+
+1752358621 source:/home/henry/osu_su25_MediaHunter_SL_DEMO2TEST/TVbackend/main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<sys/time.h>
+	<mysql/mysql.h>
+	<unistd.h>
+	<signal.h>
+	<assert.h>
+	<fcntl.h>
+	<errno.h>
+	<dirent.h>
+	<sys/wait.h>
+	<sys/stat.h>
+	<sys/statvfs.h>
+	<sys/mman.h>
+

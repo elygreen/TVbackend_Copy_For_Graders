@@ -1,0 +1,8 @@
+CREATE DEFINER=`root`@`localhost` PROCEDURE `admin_delfile_srt21`(
+file_name VARCHAR(256)
+)
+BEGIN
+DELETE FROM dc.SRT21 
+WHERE
+    Mp4_File_Name = file_name;
+END

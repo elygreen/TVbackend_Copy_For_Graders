@@ -1,0 +1,10 @@
+CREATE DEFINER=`root`@`localhost` PROCEDURE `admin_del_srt21`(
+older_than_days INT
+)
+BEGIN
+SET SQL_SAFE_UPDATES = 0;
+DELETE FROM dc.SRT21 
+WHERE
+    DATEDIFF(NOW(), Created_at) >= older_than_days;
+SET SQL_SAFE_UPDATES = 1;
+END
